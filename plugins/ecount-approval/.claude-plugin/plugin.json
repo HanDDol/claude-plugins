@@ -1,0 +1,7 @@
+{
+  "name": "ecount-approval",
+  "displayName": "이카운트 결재 조회",
+  "version": "1.0.0",
+  "description": "이카운트 전자결재에서 내가 결재할 문서와 내가 올린 기안을 조회합니다. 맥 전용이며 조회만 합니다.",
+  "author": { "name": "Han" }
+}

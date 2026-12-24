@@ -1,0 +1,12 @@
+{
+  "name": "han-plugins",
+  "description": "Han의 개인용 Claude Code 플러그인 모음",
+  "owner": { "name": "Han" },
+  "plugins": [
+    {
+      "name": "ecount-approval",
+      "source": "./plugins/ecount-approval",
+      "description": "이카운트 전자결재 목록 조회 (맥 전용, 조회만)"
+    }
+  ]
+}
